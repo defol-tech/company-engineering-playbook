@@ -1,0 +1,16 @@
+{
+  "name": "company-engineering-playbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Engineering playbook for standards, architecture, bootstrap templates, BRDD, AI-assisted development, and delivery practices.",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/validate-docs.mjs",
+    "validate": "node scripts/validate-docs.mjs",
+    "docs:serve": "python3 -m http.server 8080 --directory .",
+    "deploy:check": "npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
